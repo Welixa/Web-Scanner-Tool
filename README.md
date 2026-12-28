@@ -17,9 +17,3 @@ Bulunan her bulgu icin duzeltme (kapatma) onerisi sunar.
 - Yonlendirme zinciri ve dis yonlendirme tespiti
 - 3D terminal arayuzu (rich), seviyelendirilmis bulgu raporu
 
-## Kurulum
-
-```bash
-git clone https://github.com/<kullanici>/web_scanner.git
-cd web_scanner
-pip install -r requirements.txt
